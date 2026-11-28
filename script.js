@@ -1,0 +1,1 @@
+let s=+localStorage.getItem('streak')||0;document.getElementById('s').textContent=s;function done(){s++;localStorage.setItem('streak',s);document.getElementById('s').textContent=s}
